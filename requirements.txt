@@ -1,0 +1,5 @@
+# Python 3.8 на shared-хостинге Majordomo: свежие Flask 3.1+ и requests 2.33+
+# требуют Python >= 3.9, поэтому версии зафиксированы.
+Flask>=3.0,<3.1
+Werkzeug>=3.0,<3.1
+requests>=2.31,<2.33
